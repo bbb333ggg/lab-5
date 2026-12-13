@@ -9,15 +9,15 @@
 
 Запит 1: Позиції меню з їхніми інгредієнтами, нормами витрат та поточними залишками на складі
 
-![alt text](image-91.png)
+![alt text](5/image-91.png)
 
 Запит 2: Виторг та кількість чеків по кожному офіціанту і залу за оплаченими замовленнями
 
-![alt text](image-92.png)
+![alt text](5/image-92.png)
 
 Запит 3: Сума продажів кожної позиції меню в оплачених замовленнях із порівнянням із середньою ціною меню
 
-![alt text](image-93.png)
+![alt text](5/image-93.png)
 
 ### Створення трьох індексів та перевірка покращення продуктивності
 
@@ -35,11 +35,11 @@ CREATE INDEX idx_order_lines_order_item
 ON order_lines (order_id, item_id);
 ```
 
-![alt text](image-94.png)
+![alt text](5/image-94.png)
 
-![alt text](image-95.png)
+![alt text](5/image-95.png)
 
-![alt text](image-96.png)
+![alt text](5/image-96.png)
 
 ### Створення двох представлень
 
@@ -84,30 +84,30 @@ JOIN ingredients i ON rl.ingredient_id = i.ingredient_id;
 Перевірка представлень
 
 
-![alt text](image-97.png)
+![alt text](5/image-97.png)
 
 ### Тригер автоматичного логування
 
 - Крок 1. Таблиця логів
 
-![alt text](image-98.png)
+![alt text](5/image-98.png)
 
 - Крок 2. Тригерна функція та сам тригер
 
-![alt text](image-99.png)
+![alt text](5/image-99.png)
 
 - Перевірка роботи тригера
 
-![alt text](image-100.png)
+![alt text](5/image-100.png)
 
 ### Створення нового користувача з обмеженими правами доступу
 
-![alt text](image-101.png)
+![alt text](5/image-101.png)
 
 
 - Перевірка прав нового користувача
 
-![alt text](image-102.png)
+![alt text](5/image-102.png)
 
 ## Висновки
 # Що було реалізовано
